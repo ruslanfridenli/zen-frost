@@ -1,6 +1,6 @@
-# Zen Frost — Portfolio Pilot
+# zen frost — portfolio pilot
 
-A simulated portfolio tracker for AAPL/MSFT markets: add holdings, watch a live random-walk price feed, canvas equity curve and allocation donut.
+a simulated portfolio tracker for aapl/msft markets: add holdings, watch a live random-walk price feed, canvas equity curve and allocation donut.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A simulated portfolio tracker for AAPL/MSFT markets: add holdings, watch a live 
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/zen-frost/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/zen-frost/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A simulated portfolio tracker for AAPL/MSFT markets: add holdings, watch a live 
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Add/remove holdings with avg cost basis
-- Simulated live price feed with volatility & drift controls
-- Canvas equity curve + allocation donut
-- Persistent storage via localStorage
-- Auto-ticking market every 2.5s
-- English/German interface
+- add/remove holdings with avg cost basis
+- simulated live price feed with volatility & drift controls
+- canvas equity curve + allocation donut
+- persistent storage via localstorage
+- auto-ticking market every 2.5s
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/zen-frost.git
@@ -40,26 +40,26 @@ cd zen-frost
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Zen Frost — Portfolio Pilot
+### zen frost — portfolio pilot
 
-Ein simulierter Portfolio-Tracker für AAPL/MSFT-Märkte: Positionen hinzufügen, Live-Zufallskurs-Feed, Canvas-Kurslinie und Allokations-Diagramm.
+ein simulierter portfolio-tracker für aapl/msft-märkte: positionen hinzufügen, live-zufallskurs-feed, canvas-kurslinie und allokations-diagramm.
 
-### Funktionen
+### funktionen
 
-- Positionen mit Ø-Kosten hinzufügen/entfernen
-- Simulierter Live-Kursfeed mit Volatilitäts-/Drift-Reglern
-- Canvas-Kurslinie + Allokations-Diagramm
-- Speicherung via localStorage
-- Automatischer Markt-Tick alle 2,5s
-- Englische/deutsche Oberfläche
+- positionen mit ø-kosten hinzufügen/entfernen
+- simulierter live-kursfeed mit volatilitäts-/drift-reglern
+- canvas-kurslinie + allokations-diagramm
+- speicherung via localstorage
+- automatischer markt-tick alle 2,5s
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/zen-frost.git
@@ -67,18 +67,14 @@ cd zen-frost
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
